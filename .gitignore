@@ -3,3 +3,6 @@ plans
 c
 count_lines.c
 sqlite
+*.zip
+*.pyxapp
+*.html
